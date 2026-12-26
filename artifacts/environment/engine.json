@@ -1,0 +1,8 @@
+﻿{
+    "SqlServerVersion":  "Microsoft SQL Server 2025 (RTM-CU11-GDR) (KB5133577) - 17.0.5075.4 (X64) \n\tDec  2 2026 22:35:02 \n\tCopyright (C) 2025 Microsoft Corporation\n\tEnterprise Developer Edition (64-bit) on Linux (Ubuntu 24.04.5 LTS) \u003cX64\u003e",
+    "ProductVersion":  "17.0.5075.4",
+    "ProductLevel":  "RTM",
+    "Edition":  "Enterprise Developer Edition (64-bit)",
+    "EngineEdition":  3,
+    "ProductMajorVersion":  17
+}

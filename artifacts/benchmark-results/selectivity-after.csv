@@ -1,0 +1,4 @@
+"Scenario","ReturnedRows","LogicalReadsMedian","CpuMedian","ElapsedMedian","PlanOperators","HasKeyLookup","LookupExecutions"
+"A","137","4","1","0","Index Seek","False","0"
+"B","2053","17","3","3","Index Seek","False","0"
+"C","44660","283","38","53","Index Seek","False","0"

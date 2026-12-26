@@ -1,0 +1,3 @@
+"IndexName","type_desc","row_count","reserved_page_count","used_page_count","ReservedMB","UsedMB"
+"PK_Appointments","CLUSTERED","1000000","14777","14776","115.45","115.44"
+"IX_Appointments_ClinicId_AppointmentDate","NONCLUSTERED","1000000","6321","6250","49.38","48.83"

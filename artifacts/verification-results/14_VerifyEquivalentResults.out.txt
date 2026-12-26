@@ -1,0 +1,6 @@
+Before row count: 2053
+After row count:  2053
+Result equivalence verified: matching row counts, EXCEPT in both directions returned no rows, and AppointmentId remained unique.
+BeforeRowCount AfterRowCount BeforeExceptAfter AfterExceptBefore
+-------------- ------------- ----------------- -----------------
+          2053          2053                 0                 0

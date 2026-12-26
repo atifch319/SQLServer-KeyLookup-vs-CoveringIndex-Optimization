@@ -1,0 +1,3 @@
+Window,QueryId,PlanId,Executions,AvgDurationMs,AvgCpuMs,AvgLogicalReads,PlanContainsLookup
+BEFORE,1,1,10,25.57,24.96,6995.90,1
+AFTER,1,11,10,4.27,4.26,17.00,0

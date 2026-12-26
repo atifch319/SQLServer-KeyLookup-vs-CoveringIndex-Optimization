@@ -1,0 +1,111 @@
+"Label","Iteration","ReturnedRows","LogicalReads","PhysicalReads","ReadAheadReads","ScanCount","CpuMs","ElapsedMs","PlanOperators","HasKeyLookup","LookupExecutions","IoText","TimeText"
+"AFTER","1","2053","17","0","0","1","4","4",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 4 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 4 ms."
+"AFTER","2","2053","17","0","0","1","5","6",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 6 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 6 ms."
+"AFTER","3","2053","17","0","0","1","5","5",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 5 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 5 ms."
+"AFTER","4","2053","17","0","0","1","5","5",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 5 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 5 ms."
+"AFTER","5","2053","17","0","0","1","4","4",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 4 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 4 ms."
+"AFTER","6","2053","17","0","0","1","5","5",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 4 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 5 ms."
+"AFTER","7","2053","17","0","0","1","4","4",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 3 ms,  elapsed time = 4 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 4 ms."
+"AFTER","8","2053","17","0","0","1","5","5",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 5 ms.
+
+ SQL Server Execution Times:
+   CPU time = 5 ms,  elapsed time = 5 ms."
+"AFTER","9","2053","17","0","0","1","6","7",,,,"Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 6 ms,  elapsed time = 6 ms.
+
+ SQL Server Execution Times:
+   CPU time = 6 ms,  elapsed time = 7 ms."
+"AFTER","10","2053","17","0","0","1","4","5","Index Seek","False","0","Table 'Appointments'. Scan count 1, logical reads 17, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.","SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 4 ms.
+
+ SQL Server Execution Times:
+   CPU time = 4 ms,  elapsed time = 5 ms."

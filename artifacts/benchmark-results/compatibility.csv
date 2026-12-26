@@ -1,0 +1,4 @@
+"CompatibilityLevel","ReturnedRows","LogicalReadsMedian","CpuMedian","ElapsedMedian","PlanOperators","HasKeyLookup","Status"
+"150","2053","17","2","2","Index Seek","False","Executed"
+"160","2053","17","3","3","Index Seek","False","Executed"
+"170","2053","17","2","2","Index Seek","False","Executed"

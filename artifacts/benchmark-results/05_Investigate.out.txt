@@ -1,0 +1,211 @@
+=== 1. High logical-read cached queries ===
+execution_count      total_logical_reads  avg_logical_reads    total_cpu_ms         total_elapsed_ms     last_execution_time     statement_text                                                                                                                                                                                                                                                  
+-------------------- -------------------- -------------------- -------------------- -------------------- ----------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                  14                91810                 6557                  217                  217 2026-12-26 11:52:55.087 SELECT
+        AppointmentId,
+        PatientId,
+        ProviderId,
+        AppointmentDate,
+        AppointmentStatus,
+        AppointmentTypeId,
+        AppointmentFee
+    FROM Scheduling.Appointments
+    WHERE ClinicId = @ClinicId
+      AND A
+=== 2. High worker-time cached queries ===
+execution_count      total_cpu_ms         avg_cpu_ms           avg_logical_reads    last_execution_time     statement_text                                                                                                                                                                                                                                                  
+-------------------- -------------------- -------------------- -------------------- ----------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                  14                  217                   15                 6557 2026-12-26 11:52:55.087 SELECT
+        AppointmentId,
+        PatientId,
+        ProviderId,
+        AppointmentDate,
+        AppointmentStatus,
+        AppointmentTypeId,
+        AppointmentFee
+    FROM Scheduling.Appointments
+    WHERE ClinicId = @ClinicId
+      AND A
+=== 3. Frequently executed cached queries ===
+execution_count      avg_logical_reads    avg_cpu_ms           last_execution_time     statement_text                                                                                                                                                                                                                                                  
+-------------------- -------------------- -------------------- ----------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                  14                 6557                   15 2026-12-26 11:52:55.087 SELECT
+        AppointmentId,
+        PatientId,
+        ProviderId,
+        AppointmentDate,
+        AppointmentStatus,
+        AppointmentTypeId,
+        AppointmentFee
+    FROM Scheduling.Appointments
+    WHERE ClinicId = @ClinicId
+      AND A
+=== 4. Cached plans that contain Key Lookup ===
+execution_count      avg_logical_reads    last_execution_time     PlanContainsKeyLookup statement_text                                                                                                                                                                                                                                                  
+-------------------- -------------------- ----------------------- --------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+=== 5. Index definitions on Scheduling.Appointments ===
+IndexName                                                                                                                        type_desc                                                    is_unique is_primary_key key_ordinal is_included_column ColumnName                                                                                                                       DataType                                                                                                                         max_length is_nullable
+-------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------ --------- -------------- ----------- ------------------ -------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------- ---------- -----------
+PK_Appointments                                                                                                                  CLUSTERED                                                            1              1           1                  0 AppointmentId                                                                                                                    bigint                                                                                                                                    8           0
+IX_Appointments_ClinicId_AppointmentDate                                                                                         NONCLUSTERED                                                         0              0           1                  0 ClinicId                                                                                                                         int                                                                                                                                       4           0
+IX_Appointments_ClinicId_AppointmentDate                                                                                         NONCLUSTERED                                                         0              0           2                  0 AppointmentDate                                                                                                                  datetime2                                                                                                                                 6           0
+=== 6. Index usage stats (cumulative since restart or last detach) ===
+SchemaName                                                                                                                       TableName                                                                                                                        IndexName                                                                                                                        user_seeks           user_scans           user_lookups         user_updates         last_user_seek          last_user_lookup       
+-------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------- -------------------- -------------------- -------------------- -------------------- ----------------------- -----------------------
+Scheduling                                                                                                                       Appointments                                                                                                                     PK_Appointments                                                                                                                                     0                    0                   18                    0                    NULL 2026-12-26 11:52:55.270
+Scheduling                                                                                                                       Appointments                                                                                                                     IX_Appointments_ClinicId_AppointmentDate                                                                                                           21                    2                    0                    0 2026-12-26 11:52:55.270                    NULL
+=== 7. Index operational stats (cumulative; includes range_scan_count and lookup activity) ===
+IndexName                                                                                                                        leaf_insert_count    leaf_update_count    leaf_delete_count    range_scan_count     singleton_lookup_count row_lock_wait_count  page_lock_wait_count
+-------------------------------------------------------------------------------------------------------------------------------- -------------------- -------------------- -------------------- -------------------- ---------------------- -------------------- --------------------
+PK_Appointments                                                                                                                                     0                    0                    0                    0                  36954                    0                    0
+IX_Appointments_ClinicId_AppointmentDate                                                                                                            0                    0                    0                   23                      0                    0                    0
+=== 8. Index size from partition stats ===
+IndexName                                                                                                                        type_desc                                                    row_count            reserved_page_count  used_page_count      in_row_data_page_count ReservedMB     UsedMB        
+-------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------ -------------------- -------------------- -------------------- ---------------------- -------------- --------------
+PK_Appointments                                                                                                                  CLUSTERED                                                                 1000000                14777                14776                  14706         115.45         115.44
+IX_Appointments_ClinicId_AppointmentDate                                                                                         NONCLUSTERED                                                              1000000                 3065                 2997                   2973          23.95          23.41
+=== 9. Statistics freshness ===
+StatisticsName                                                                                                                   auto_created user_created last_updated                           rows                 rows_sampled         modification_counter steps      
+-------------------------------------------------------------------------------------------------------------------------------- ------------ ------------ -------------------------------------- -------------------- -------------------- -------------------- -----------
+PK_Appointments                                                                                                                             0            0            2026-12-26 11:50:10.4900000              1000000              1000000                    0           3
+_WA_Sys_00000002_48CFD27E                                                                                                                   1            0            2026-12-26 11:50:10.7800000              1000000              1000000                    0          20
+_WA_Sys_00000005_48CFD27E                                                                                                                   1            0            2026-12-26 11:50:11.1700000              1000000              1000000                    0          85
+IX_Appointments_ClinicId_AppointmentDate                                                                                                    0            0            2026-12-26 11:50:11.5633333              1000000              1000000                    0          20
+=== 10. Query Store: expensive recent queries ===
+query_id             plan_id              count_executions     avg_duration_ms          avg_cpu_ms               avg_logical_io_reads     last_execution_time                           query_sql_text                                                                                                                                                                                                                                                  
+-------------------- -------------------- -------------------- ------------------------ ------------------------ ------------------------ --------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                  19                   21                    3       53.491666666666667       51.478333333333339        8026.666666666667            2026-12-26 11:52:49.0400000 +00:00 (@ClinicId int,@StartDate datetime2(0),@EndDate datetime2(0))SELECT
+        AppointmentId,
+        PatientId,
+        ProviderId,
+        AppointmentDate,
+        AppointmentStatus,
+        AppointmentTypeId,
+        AppointmentFee
+    FROM Schedul
+                  28                   30                    1                   137.75       875.33100000000002                   7903.0            2026-12-26 11:52:55.4000000 +00:00 SELECT AppointmentId, PatientId, ProviderId, AppointmentDate, AppointmentStatus, AppointmentTypeId, AppointmentFee
+INTO dbo.BeforeDashboardResults
+FROM Scheduling.Appointments
+WHERE ClinicId = 10 AND AppointmentDate >= '2026-06-01' AND AppointmentDate <
+                  19                   21                   14       15.560785714285714       15.558428571428571       6557.8571428571431            2026-12-26 11:52:55.1000000 +00:00 (@ClinicId int,@StartDate datetime2(0),@EndDate datetime2(0))SELECT
+        AppointmentId,
+        PatientId,
+        ProviderId,
+        AppointmentDate,
+        AppointmentStatus,
+        AppointmentTypeId,
+        AppointmentFee
+    FROM Schedul
+                  14                   16                    1                   66.991       65.420000000000002                   3648.0            2026-12-26 11:52:53.8500000 +00:00 SELECT
+    @@VERSION AS SqlServerVersion,
+    CAST(SERVERPROPERTY('ProductVersion') AS nvarchar(128)) AS ProductVersion,
+    CAST(SERVERPROPERTY('Edition') AS nvarchar(128)) AS Edition,
+    CAST(SERVERPROPERTY('ProductMajorVersion') AS int) AS ProductM
+                  15                   17                    1       171.91999999999999       171.90700000000001                   2989.0            2026-12-26 11:52:54.0370000 +00:00 SELECT ClinicId, COUNT_BIG(*) AS AppointmentCount
+FROM Scheduling.Appointments
+GROUP BY ClinicId
+ORDER BY ClinicId                                                                                                                                           
+                  35                   37                    1       6.4980000000000002       6.4980000000000002                    453.0            2026-12-26 11:52:55.9970000 +00:00 SELECT
+    i.name AS IndexName,
+    ios.leaf_insert_count,
+    ios.leaf_update_count,
+    ios.leaf_delete_count,
+    ios.range_scan_count,
+    ios.singleton_lookup_count,
+    ios.row_lock_wait_count,
+    ios.page_lock_wait_count
+FROM sys.dm_db_ind
+                  20                   22                    1       4.6210000000000004       4.6200000000000001                    171.0            2026-12-26 11:52:41.6400000 +00:00 SELECT DB_ID() AS database_id,
+			is_remote_data_archive_enabled,
+			temporal_type,
+			is_memory_optimized,
+			lock_escalation,
+			type,
+			COUNT_BIG(*) AS NumTables,
+			is_node,
+			is_edge
+			FROM sys.tables WITH(nolock)
+			GROUP BY
+			is_remote_data_arch
+                  16                   18                    1       5.7130000000000001       5.7119999999999997                    151.0            2026-12-26 11:52:54.0570000 +00:00 SELECT 'A' AS Scenario, COUNT(*) AS ReturnedRows
+FROM Scheduling.Appointments
+WHERE ClinicId = 10 AND AppointmentDate >= '2026-06-03' AND AppointmentDate < '2026-06-04'
+UNION ALL
+SELECT 'B', COUNT(*)
+FROM Scheduling.Appointments
+WHERE ClinicId = 10 A
+                  27                   29                    1       4.2210000000000001       4.2199999999999998                    116.0            2026-12-26 11:52:54.2430000 +00:00 WITH COL_VAL(object_id,EncryptedColumns,AllowEnclaveComputations) AS
+			(SELECT object_id,
+			COUNT_BIG(*) AS EncryptedColumns,
+			max(M.allow_enclave_computations) AS AllowEnclaveComputations
+			FROM  sys.columns C WITH(nolock) inner join sys.column_encry
+                  33                   35                    1       2.5600000000000001                    1.996                    101.0            2026-12-26 11:52:55.9900000 +00:00 SELECT
+    i.name AS IndexName,
+    i.type_desc,
+    i.is_unique,
+    i.is_primary_key,
+    ic.key_ordinal,
+    ic.is_included_column,
+    c.name AS ColumnName,
+    t.name AS DataType,
+    c.max_length,
+    c.is_nullable
+FROM sys.indexes AS i
+I
+                  21                   23                    1      0.32900000000000001      0.32900000000000001                     48.0            2026-12-26 11:52:44.8200000 +00:00 SELECT
+			db_id() AS database_id,
+			desired_state AS QueryStoreDesiredState,
+			actual_state AS QueryStoreActualState,
+			current_storage_size_mb AS QueryStoreCurrentStorageSizeMb,
+			readonly_reason as QueryStoreReadOnlyReason
+			FROM sys.database_query_
+                  37                   39                    1                    3.226       3.2250000000000001                     28.0            2026-12-26 11:52:56.0000000 +00:00 SELECT
+    s.name AS StatisticsName,
+    s.auto_created,
+    s.user_created,
+    sp.last_updated,
+    sp.rows,
+    sp.rows_sampled,
+    sp.modification_counter,
+    sp.steps
+FROM sys.stats AS s
+CROSS APPLY sys.dm_db_stats_properties(s.object_id, 
+                  26                   28                    1      0.58699999999999997      0.58599999999999997                     24.0            2026-12-26 11:52:51.3200000 +00:00 SELECT
+			db_id() as database_id,
+			COUNT_BIG(DISTINCT(V.column_encryption_key_id)) AS [ColumnEncryptionKeyCount],
+			CASE
+			WHEN V.encryption_algorithm_name = 'RSA_OAEP' THEN encryption_algorithm_name
+			ELSE 'CustomAlgorithm'
+			END AS encryption_algor
+                  25                   27                    1      0.82799999999999996      0.82799999999999996                     23.0            2026-12-26 11:52:49.4570000 +00:00 select
+			db_id() as database_id,
+			COUNT_BIG(*) AS ColumnMasterKeyCount,
+			CASE WHEN key_store_provider_name IN ('MSSQL_CERTIFICATE_STORE', 'MSSQL_CSP_PROVIDER', 'MSSQL_CNG_STORE', 'Azure_Key_Vault', 'MSSQL_JAVA_KEYSTORE') THEN key_store_provider_name E
+                  36                   38                    1                    1.222       1.2210000000000001                     17.0            2026-12-26 11:52:55.9970000 +00:00 SELECT
+    i.name AS IndexName,
+    i.type_desc,
+    ps.row_count,
+    ps.reserved_page_count,
+    ps.used_page_count,
+    ps.in_row_data_page_count,
+    CAST(ps.reserved_page_count * 8.0 / 1024 AS DECIMAL(12,2)) AS ReservedMB,
+    CAST(ps.used_pag
+                  13                   15                    1      0.48899999999999999      0.48899999999999999                     12.0            2026-12-26 11:52:53.7100000 +00:00 SELECT compatibility_level FROM sys.databases WHERE name = DB_NAME()                                                                                                                                                                                            
+                  24                   26                    1      0.42099999999999999      0.42099999999999999                     11.0            2026-12-26 11:52:49.3970000 +00:00 SELECT COUNT(*) AS include_cols FROM sys.index_columns ic JOIN sys.indexes i ON i.object_id=ic.object_id AND i.index_id=ic.index_id WHERE i.name='IX_Appointments_ClinicId_AppointmentDate' AND ic.is_included_column=1                                         
+                  23                   25                    1                    0.254                    0.253                      9.0            2026-12-26 11:52:49.3930000 +00:00 SELECT name, type_desc FROM sys.indexes WHERE object_id=OBJECT_ID('Scheduling.Appointments')                                                                                                                                                                    
+                  22                   24                    1       17.675999999999998      0.34799999999999998                      8.0            2026-12-26 11:52:47.6070000 +00:00 SELECT
+			db_id() as database_id,
+			pending_message_count AS QueryStorePendingMessageCount,
+			messaging_memory_used_mb AS QueryStoreMessagingMemUsedMb
+			FROM sys.database_query_store_internal_state WITH(nolock)                                           
+                  34                   36                    1                    1.597       1.5960000000000001                      6.0            2026-12-26 11:52:55.9900000 +00:00 SELECT
+    OBJECT_SCHEMA_NAME(ius.object_id) AS SchemaName,
+    OBJECT_NAME(ius.object_id) AS TableName,
+    i.name AS IndexName,
+    ius.user_seeks,
+    ius.user_scans,
+    ius.user_lookups,
+    ius.user_updates,
+    ius.last_user_seek,
+    ius.l
+Investigation queries completed. Correlate DMV evidence with an actual execution plan.

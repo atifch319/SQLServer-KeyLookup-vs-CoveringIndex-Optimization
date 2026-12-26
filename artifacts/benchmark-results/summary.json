@@ -1,0 +1,312 @@
+﻿{
+    "GeneratedAt":  "2026-12-26T16:54:00",
+    "Engine":  {
+                   "Edition":  "Enterprise Developer Edition (64-bit)",
+                   "ProductMajorVersion":  17,
+                   "ProductVersion":  "17.0.5075.4",
+                   "CompatibilityLevel":  170
+               },
+    "Before":  {
+                   "ReturnedRows":  2053,
+                   "LogicalReadsMedian":  6297,
+                   "LogicalReadsMin":  6297,
+                   "LogicalReadsMax":  6298,
+                   "CpuMedian":  14,
+                   "CpuMin":  10,
+                   "CpuMax":  21,
+                   "CpuMean":  14.8,
+                   "ElapsedMedian":  14.5,
+                   "ElapsedMin":  11,
+                   "ElapsedMax":  21,
+                   "ElapsedMean":  15.3,
+                   "PhysicalReadsLast":  0,
+                   "PlanOperators":  "Nested Loops, Index Seek, Clustered Index Seek",
+                   "HasKeyLookup":  true,
+                   "LookupExecutions":  2054
+               },
+    "After":  {
+                  "ReturnedRows":  2053,
+                  "LogicalReadsMedian":  17,
+                  "LogicalReadsMin":  17,
+                  "LogicalReadsMax":  17,
+                  "CpuMedian":  5,
+                  "CpuMin":  4,
+                  "CpuMax":  6,
+                  "CpuMean":  4.7,
+                  "ElapsedMedian":  5,
+                  "ElapsedMin":  4,
+                  "ElapsedMax":  7,
+                  "ElapsedMean":  5,
+                  "PhysicalReadsLast":  0,
+                  "PlanOperators":  "Index Seek",
+                  "HasKeyLookup":  false,
+                  "LookupExecutions":  0
+              },
+    "LogicalReadReductionPct":  99.73,
+    "CpuReductionPct":  64.29,
+    "ElapsedReductionPct":  65.52,
+    "ElapsedSpeedRatio":  2.9,
+    "IndexStorage":  {
+                         "AfterReservedMB":  "49.38",
+                         "BeforeReservedMB":  "23.95",
+                         "StorageIncreasePct":  106.18
+                     },
+    "SelectivityBefore":  [
+                              {
+                                  "Scenario":  "A",
+                                  "ReturnedRows":  137,
+                                  "LogicalReadsMedian":  424,
+                                  "CpuMedian":  1,
+                                  "ElapsedMedian":  1,
+                                  "PlanOperators":  "Nested Loops, Index Seek, Clustered Index Seek",
+                                  "HasKeyLookup":  true,
+                                  "LookupExecutions":  138
+                              },
+                              {
+                                  "Scenario":  "B",
+                                  "ReturnedRows":  2053,
+                                  "LogicalReadsMedian":  6297,
+                                  "CpuMedian":  12,
+                                  "ElapsedMedian":  13,
+                                  "PlanOperators":  "Nested Loops, Index Seek, Clustered Index Seek",
+                                  "HasKeyLookup":  true,
+                                  "LookupExecutions":  2054
+                              },
+                              {
+                                  "Scenario":  "C",
+                                  "ReturnedRows":  44660,
+                                  "LogicalReadsMedian":  15046,
+                                  "CpuMedian":  390,
+                                  "ElapsedMedian":  147,
+                                  "PlanOperators":  "Parallelism, Sort, Clustered Index Scan",
+                                  "HasKeyLookup":  false,
+                                  "LookupExecutions":  0
+                              }
+                          ],
+    "SelectivityAfter":  [
+                             {
+                                 "Scenario":  "A",
+                                 "ReturnedRows":  137,
+                                 "LogicalReadsMedian":  4,
+                                 "CpuMedian":  1,
+                                 "ElapsedMedian":  0,
+                                 "PlanOperators":  "Index Seek",
+                                 "HasKeyLookup":  false,
+                                 "LookupExecutions":  0
+                             },
+                             {
+                                 "Scenario":  "B",
+                                 "ReturnedRows":  2053,
+                                 "LogicalReadsMedian":  17,
+                                 "CpuMedian":  3,
+                                 "ElapsedMedian":  3,
+                                 "PlanOperators":  "Index Seek",
+                                 "HasKeyLookup":  false,
+                                 "LookupExecutions":  0
+                             },
+                             {
+                                 "Scenario":  "C",
+                                 "ReturnedRows":  44660,
+                                 "LogicalReadsMedian":  283,
+                                 "CpuMedian":  38,
+                                 "ElapsedMedian":  53,
+                                 "PlanOperators":  "Index Seek",
+                                 "HasKeyLookup":  false,
+                                 "LookupExecutions":  0
+                             }
+                         ],
+    "Compatibility":  [
+                          {
+                              "CompatibilityLevel":  150,
+                              "ReturnedRows":  2053,
+                              "LogicalReadsMedian":  17,
+                              "CpuMedian":  2,
+                              "ElapsedMedian":  2,
+                              "PlanOperators":  "Index Seek",
+                              "HasKeyLookup":  false,
+                              "Status":  "Executed"
+                          },
+                          {
+                              "CompatibilityLevel":  160,
+                              "ReturnedRows":  2053,
+                              "LogicalReadsMedian":  17,
+                              "CpuMedian":  3,
+                              "ElapsedMedian":  3,
+                              "PlanOperators":  "Index Seek",
+                              "HasKeyLookup":  false,
+                              "Status":  "Executed"
+                          },
+                          {
+                              "CompatibilityLevel":  170,
+                              "ReturnedRows":  2053,
+                              "LogicalReadsMedian":  17,
+                              "CpuMedian":  2,
+                              "ElapsedMedian":  2,
+                              "PlanOperators":  "Index Seek",
+                              "HasKeyLookup":  false,
+                              "Status":  "Executed"
+                          }
+                      ],
+    "WriteResults":  [
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "INSERT",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  32,
+                             "ElapsedMs":  54,
+                             "ClientElapsedMs":  75,
+                             "LogicalReads":  6186
+                         },
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "UPDATE_INCLUDED_COLUMN",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  5,
+                             "ElapsedMs":  7,
+                             "ClientElapsedMs":  12,
+                             "LogicalReads":  18
+                         },
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "UPDATE_NONINDEXED_COLUMN",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  6,
+                             "ElapsedMs":  8,
+                             "ClientElapsedMs":  13,
+                             "LogicalReads":  167
+                         },
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "DELETE",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  314,
+                             "ElapsedMs":  69,
+                             "ClientElapsedMs":  223,
+                             "LogicalReads":  26299
+                         },
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "INSERT",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  124,
+                             "ElapsedMs":  191,
+                             "ClientElapsedMs":  207,
+                             "LogicalReads":  35399
+                         },
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "UPDATE_INCLUDED_COLUMN",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  45,
+                             "ElapsedMs":  50,
+                             "ClientElapsedMs":  55,
+                             "LogicalReads":  151
+                         },
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "UPDATE_NONINDEXED_COLUMN",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  53,
+                             "ElapsedMs":  58,
+                             "ClientElapsedMs":  64,
+                             "LogicalReads":  1629
+                         },
+                         {
+                             "IndexDesign":  "NonCovering",
+                             "Operation":  "DELETE",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  432,
+                             "ElapsedMs":  221,
+                             "ClientElapsedMs":  375,
+                             "LogicalReads":  80602
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "INSERT",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  20,
+                             "ElapsedMs":  29,
+                             "ClientElapsedMs":  41,
+                             "LogicalReads":  5717
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "UPDATE_INCLUDED_COLUMN",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  30,
+                             "ElapsedMs":  34,
+                             "ClientElapsedMs":  41,
+                             "LogicalReads":  6416
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "UPDATE_NONINDEXED_COLUMN",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  7,
+                             "ElapsedMs":  10,
+                             "ClientElapsedMs":  14,
+                             "LogicalReads":  167
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "DELETE",
+                             "BatchSize":  1000,
+                             "AffectedRows":  1000,
+                             "CpuMs":  277,
+                             "ElapsedMs":  65,
+                             "ClientElapsedMs":  192,
+                             "LogicalReads":  26299
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "INSERT",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  127,
+                             "ElapsedMs":  178,
+                             "ClientElapsedMs":  191,
+                             "LogicalReads":  33145
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "UPDATE_INCLUDED_COLUMN",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  409,
+                             "ElapsedMs":  421,
+                             "ClientElapsedMs":  429,
+                             "LogicalReads":  63924
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "UPDATE_NONINDEXED_COLUMN",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  116,
+                             "ElapsedMs":  127,
+                             "ClientElapsedMs":  141,
+                             "LogicalReads":  1629
+                         },
+                         {
+                             "IndexDesign":  "Covering",
+                             "Operation":  "DELETE",
+                             "BatchSize":  10000,
+                             "AffectedRows":  10000,
+                             "CpuMs":  524,
+                             "ElapsedMs":  192,
+                             "ClientElapsedMs":  329,
+                             "LogicalReads":  84052
+                         }
+                     ]
+}

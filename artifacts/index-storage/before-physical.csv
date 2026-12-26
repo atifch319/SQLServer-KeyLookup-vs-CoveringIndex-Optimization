@@ -1,0 +1,3 @@
+"IndexName","index_depth","page_count","avg_page_space_used_in_percent","avg_record_size_in_bytes"
+"PK_Appointments","3","14706","99.544798616259","116.505"
+"IX_Appointments_ClinicId_AppointmentDate","3","2973","99.7115641215715","22"

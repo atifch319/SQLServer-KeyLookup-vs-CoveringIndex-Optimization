@@ -1,0 +1,110 @@
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 20 ms,  elapsed time = 21 ms.
+
+ SQL Server Execution Times:
+   CPU time = 20 ms,  elapsed time = 21 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 11 ms,  elapsed time = 12 ms.
+
+ SQL Server Execution Times:
+   CPU time = 11 ms,  elapsed time = 12 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 13 ms,  elapsed time = 14 ms.
+
+ SQL Server Execution Times:
+   CPU time = 13 ms,  elapsed time = 14 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 14 ms,  elapsed time = 14 ms.
+
+ SQL Server Execution Times:
+   CPU time = 14 ms,  elapsed time = 14 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 13 ms,  elapsed time = 14 ms.
+
+ SQL Server Execution Times:
+   CPU time = 15 ms,  elapsed time = 15 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 13 ms,  elapsed time = 14 ms.
+
+ SQL Server Execution Times:
+   CPU time = 14 ms,  elapsed time = 15 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 20 ms,  elapsed time = 21 ms.
+
+ SQL Server Execution Times:
+   CPU time = 21 ms,  elapsed time = 21 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 13 ms,  elapsed time = 13 ms.
+
+ SQL Server Execution Times:
+   CPU time = 13 ms,  elapsed time = 13 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 16 ms,  elapsed time = 17 ms.
+
+ SQL Server Execution Times:
+   CPU time = 17 ms,  elapsed time = 17 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 0 ms,  elapsed time = 0 ms.
+
+ SQL Server Execution Times:
+   CPU time = 10 ms,  elapsed time = 11 ms.
+
+ SQL Server Execution Times:
+   CPU time = 10 ms,  elapsed time = 11 ms.

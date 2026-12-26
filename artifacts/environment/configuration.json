@@ -1,0 +1,16 @@
+﻿{
+    "SqlServerVersion":  "Microsoft SQL Server 2025 (RTM-CU11-GDR) (KB5133577) - 17.0.5075.4 (X64) \n\tDec  2 2026 22:35:02 \n\tCopyright (C) 2025 Microsoft Corporation\n\tEnterprise Developer Edition (64-bit) on Linux (Ubuntu 24.04.5 LTS) \u003cX64\u003e",
+    "ProductVersion":  "17.0.5075.4",
+    "Edition":  "Enterprise Developer Edition (64-bit)",
+    "ProductMajorVersion":  17,
+    "compatibility_level":  170,
+    "recovery_model_desc":  "SIMPLE",
+    "is_query_store_on":  true,
+    "AppointmentRows":  1000000,
+    "MaxDOP":  0,
+    "CostThreshold":  5,
+    "MaxServerMemoryMB":  2147483647,
+    "CpuCount":  8,
+    "PhysicalMemoryMB":  4096,
+    "SqlServerStartTime":  "\/Date(1798267454973)\/"
+}

@@ -1,0 +1,4 @@
+"Scenario","ReturnedRows","LogicalReadsMedian","CpuMedian","ElapsedMedian","PlanOperators","HasKeyLookup","LookupExecutions"
+"A","137","424","1","1","Nested Loops, Index Seek, Clustered Index Seek","True","138"
+"B","2053","6297","12","13","Nested Loops, Index Seek, Clustered Index Seek","True","2054"
+"C","44660","15046","390","147","Parallelism, Sort, Clustered Index Scan","False","0"

@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.env.local
+
+# SQL Server / SSMS
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.ndf
+
+# Build / tooling
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python / Node leftovers
+__pycache__/
+node_modules/
+
+# Keep artifact folders, ignore bulky transient dumps if regenerated locally
+artifacts/**/*.tmp
